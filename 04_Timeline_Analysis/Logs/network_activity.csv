@@ -1,0 +1,2 @@
+timestamp_ist,device,source,destination,activity,notes
+2026-11-27 09:24:10,FW-01,SERVER-01,192.0.2.25,Outbound connection,Illustrative TEST-NET address; not a real IOC

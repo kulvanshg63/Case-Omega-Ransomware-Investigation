@@ -1,0 +1,6 @@
+timestamp_ist,host,event_type,details,notes
+2026-11-27 09:14:22,SERVER-01,Successful logon,svc_backup,Synthetic event log entry
+2026-11-27 09:18:07,SERVER-01,New service installation,UpdateHelper,Synthetic service-installation event
+2026-11-27 09:21:43,SERVER-01,File modification activity,Shared patient-records test folder,Synthetic file activity; no real patient data
+2026-11-27 09:27:32,SERVER-01,Multiple file changes,Test directory,Simulated ransomware-like activity; no files encrypted
+2026-11-27 09:29:51,SERVER-01,Multiple file access failures,Test directory,Synthetic event

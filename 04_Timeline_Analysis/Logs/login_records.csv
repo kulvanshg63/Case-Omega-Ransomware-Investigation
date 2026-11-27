@@ -1,0 +1,3 @@
+timestamp_ist,host,account,result,notes
+2026-11-27 09:14:22,SERVER-01,svc_backup,Success,Synthetic
+2026-11-27 09:16:05,WS-02,hospital_user,Success,Synthetic

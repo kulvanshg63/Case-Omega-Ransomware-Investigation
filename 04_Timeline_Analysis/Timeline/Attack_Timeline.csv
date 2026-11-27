@@ -1,0 +1,11 @@
+timestamp_ist,host_or_team,event,details,source
+2026-11-27 09:14:22,SERVER-01,Successful logon,svc_backup,System event
+2026-11-27 09:16:05,WS-02,Successful logon,hospital_user,Login record
+2026-11-27 09:18:07,SERVER-01,New service installation,UpdateHelper,System event
+2026-11-27 09:21:43,SERVER-01,File modification activity,Shared patient-records test folder,System event
+2026-11-27 09:24:10,FW-01,Outbound connection,192.0.2.25,Network activity; TEST-NET example address
+2026-11-27 09:27:32,SERVER-01,Multiple file changes,Test directory,Simulated ransomware-like activity
+2026-11-27 09:29:51,SERVER-01,Multiple file access failures,Test directory,System event
+2026-11-27 09:32:00,WS-02,Fictional ransom message reported,Helpdesk notification,Incident response log
+2026-11-27 09:35:00,IT-DESK,Incident response team notified,Incident escalation,Incident response log
+2026-11-27 09:42:00,NET-OPS,Affected test VLAN isolated,Containment action,Incident response log

@@ -1,0 +1,4 @@
+timestamp_ist,team_or_host,event,action,notes
+2026-11-27 09:32:00,WS-02,Fictional ransom message reported,Helpdesk notification,Synthetic
+2026-11-27 09:35:00,IT-DESK,Incident response team notified,Incident escalation,Synthetic
+2026-11-27 09:42:00,NET-OPS,Affected test VLAN isolated,Containment action,Simulated response action
